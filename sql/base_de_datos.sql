@@ -1,0 +1,1 @@
+-- Script de la base de datos (pendiente: tablas segun la Actividad 1)

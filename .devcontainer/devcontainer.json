@@ -1,0 +1,14 @@
+{
+  "name": "ISW-304 Grupo 10 - Servidor de base de datos",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers/features/sshd:1": {}
+  },
+  "forwardPorts": [80, 3306],
+  "portsAttributes": {
+    "80": { "label": "phpMyAdmin" },
+    "3306": { "label": "MariaDB" }
+  },
+  "postCreateCommand": "bash .devcontainer/instalar.sh",
+  "postStartCommand": "bash .devcontainer/arrancar.sh"
+}
