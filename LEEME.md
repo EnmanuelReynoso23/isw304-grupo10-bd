@@ -3,7 +3,9 @@
 Servidor GNU/Linux (Ubuntu 24.04) en GitHub Codespaces con MariaDB, phpMyAdmin y acceso SSH.
 
 ## Abrir el servidor
-1. En GitHub: botón **Code > Codespaces > Create codespace on main**. La primera vez tarda unos 5 minutos en instalar todo.
+Enlace directo: https://codespaces.new/EnmanuelReynoso23/isw304-grupo10-bd
+
+1. Abrir el enlace con su cuenta de GitHub (con GitHub Student tienen más horas gratis) y pulsar **Create codespace**. La primera vez tarda unos 5 minutos en instalar todo.
 2. Si se apagó, se vuelve a abrir desde el mismo botón; los datos se conservan.
 
 ## phpMyAdmin
@@ -25,4 +27,4 @@ Ya dentro: `mariadb -u grupo10 -pgrupo10 -e "SHOW TABLES" proyecto`
 - `docs/`: diagrama E-R y capturas.
 
 ## Integrantes
-Los 8 del Grupo 10 entran como colaboradores del repositorio.
+Cada integrante abre su propio Codespace con el enlace de arriba y saca sus capturas.
