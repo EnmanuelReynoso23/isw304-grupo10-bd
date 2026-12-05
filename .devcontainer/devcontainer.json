@@ -4,10 +4,10 @@
   "features": {
     "ghcr.io/devcontainers/features/sshd:1": {}
   },
-  "forwardPorts": [80, 3306],
+  "forwardPorts": [80, 5432],
   "portsAttributes": {
-    "80": { "label": "phpMyAdmin" },
-    "3306": { "label": "MariaDB" }
+    "80": { "label": "pgAdmin" },
+    "5432": { "label": "PostgreSQL" }
   },
   "postCreateCommand": "bash .devcontainer/instalar.sh",
   "postStartCommand": "bash .devcontainer/arrancar.sh"
